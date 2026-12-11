@@ -1,0 +1,10 @@
+.git
+.idea
+.vscode
+*.iml
+src
+k8s
+Jenkinsfile
+docker-compose.yml
+target/*
+!target/catalogue.jar
